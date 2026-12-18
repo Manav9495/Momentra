@@ -5,6 +5,8 @@ private celebrations, corporate events and cultural evenings.
 
 > **Property of [manavportfolio.in](https://manavportfolio.in)** · Designed and built by Manav Tyagi.
 
+> **Skills:** managed from the central book `manavportfoliio.in-rull-book` — the source of truth for every skill. Don't edit `skills/` here; update the book and run `node scripts/sync-skills.mjs --apply`.
+
 The section structure follows the supplied reference (hero, about, occasions, signature
 themes, gallery, testimonial, enquiry, footer), but the design is entirely new:
 
