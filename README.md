@@ -234,6 +234,12 @@ python3 -m http.server 8000   # local check of exactly what gets deployed
 
 The `og:image` paths in each page's `<head>` are relative; make them absolute once the final domain is live. Owned and maintained by [manavportfolio.in](https://manavportfolio.in).
 
+## Skills
+
+Project skills live in [`skills/`](skills/) at the root of this project. Add new
+skills and updates there first; they are later synced into the main rule book,
+[`manavportfoliio.in-rull-book`](https://github.com/Manav9495/manavportfoliio.in-rull-book).
+
 ## Credits & license
 
 - **Design & development:** Manav Tyagi / [manavportfolio.in](https://manavportfolio.in)
