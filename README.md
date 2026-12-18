@@ -5,7 +5,7 @@ private celebrations, corporate events and cultural evenings.
 
 > **Property of [manavportfolio.in](https://manavportfolio.in)** · Designed and built by Manav Tyagi.
 
-> **Skills:** managed from the central book `manavportfoliio.in-rull-book` — the source of truth for every skill. Don't edit `skills/` here; update the book and run `node scripts/sync-skills.mjs --apply`.
+> **Skills:** managed from the central book `Manav-Design-Rull-Book` — the source of truth for every skill. Don't edit `skills/` here; update the book and run `node scripts/sync-skills.mjs --apply`.
 
 The section structure follows the supplied reference (hero, about, occasions, signature
 themes, gallery, testimonial, enquiry, footer), but the design is entirely new:
@@ -155,7 +155,7 @@ the URLs in `index.html` and the `img` fields in `app.js` with your own images; 
 
 ## Design notes
 
-Built using the skills from `manavportfoliio.in-rull-book`, principally:
+Built using the skills from `Manav-Design-Rull-Book`, principally:
 
 - **Hallmark** — token-only colours/type, no invented metrics beyond what the reference supplied, hero content visible above the fold, reduced-motion support.
 - **Unslop** — quiet chrome with one rich moment (the photographs and the dark builder panel), sentence-case labels, no gradients/glows/emoji, one icon style.
@@ -240,7 +240,7 @@ The `og:image` paths in each page's `<head>` are relative; make them absolute on
 
 Project skills live in [`skills/`](skills/) at the root of this project. Add new
 skills and updates there first; they are later synced into the main rule book,
-[`manavportfoliio.in-rull-book`](https://github.com/Manav9495/manavportfoliio.in-rull-book).
+[`Manav-Design-Rull-Book`](https://github.com/Manav9495/Manav-Design-Rull-Book).
 
 ## Credits & license
 
