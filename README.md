@@ -256,7 +256,7 @@ skills and updates there first; they are later synced into the main rule book,
 - **Hero film:** Pexels (free licence)
 - **Fonts:** Fraunces and Manrope, self-hosted (SIL Open Font License)
 
-© 2026 Momentra. All rights reserved. Code and design are proprietary to the site owner; brand and content belong to Momentra.
+Copyright (c) 2026 Manav Tyagi · manavportfolio.in · contact@manavportfolio.in
 
 ---
 
@@ -278,4 +278,6 @@ govern the same files at the same time.
 
 For licensing or collaboration enquiries, write to
 [contact@manavportfolio.in](mailto:contact@manavportfolio.in).
+
+Copyright (c) 2026 Manav Tyagi · [manavportfolio.in](https://manavportfolio.in) · contact@manavportfolio.in
 
